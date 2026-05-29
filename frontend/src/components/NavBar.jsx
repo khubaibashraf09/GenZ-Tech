@@ -121,7 +121,7 @@ const NavBar = () => {
         </div>
         <div onClick={() => setVisible(false)}>
           <NavLink className={"py-2 pl-6 border-b block"} to="/">Home</NavLink>
-          <NavLink className={"py-2 pl-6 border-b block"} to="/collections">Collection</NavLink>
+          <NavLink className={"py-2 pl-6 border-b block"} to="/collection">Collection</NavLink>
           <NavLink className={"py-2 pl-6 border-b block"} to="/about">About</NavLink>
           <NavLink className={"py-2 pl-6 border-b block"} to="/contact">Contact</NavLink>
         </div>
