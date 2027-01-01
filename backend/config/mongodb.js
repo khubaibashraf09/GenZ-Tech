@@ -5,7 +5,7 @@ const connectDB = async () => {
         console.log("DB Connected");
         
     })
-    await mongoose.connect(`${process.env.MONGODB_URI}/genztech`)
+    await mongoose.connect(`${process.env.MONGODB_URI}/GenZ-tech`)
 }
 
 export default connectDB;
